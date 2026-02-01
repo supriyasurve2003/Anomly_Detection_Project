@@ -23,6 +23,10 @@ The project simulates a **production-ready ML workflow**, covering:
 - Business insight generation
 
 ---
+## Dataset
+
+This project uses the **Building Data Genome Project 2 electricity dataset**.  
+You can download the dataset from the official repository: [electricity_cleaned.csv](https://github.com/buds-lab/building-data-genome-project-2/raw/master/data/meters/cleaned/electricity_cleaned.csv)
 
 ## 📊 Dataset Information
 - **Dataset Name:** Building Data Genome Project 2 (BDG2)
@@ -33,6 +37,9 @@ The project simulates a **production-ready ML workflow**, covering:
 - **Countries:** 19
 - **Time Period:** 2016–2017
 - **File Size:** ~595 MB
+
+
+
 
 ### Key Features
 - Timestamp (hourly)
